@@ -1,0 +1,6 @@
+{
+  "name": "Эфир: Космическая Одиссея",
+  "description": "Галактическая игра об исследовании космоса с эволюцией корабля, метеоритами, чёрными дырами, эмбиент-саундтреком и космической викториной.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
